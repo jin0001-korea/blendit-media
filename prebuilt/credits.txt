@@ -75,3 +75,5 @@ i83.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
 i84.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
 i85.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
 i86.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
+i87.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
+i88.mp4	Music: "Inspired" by Kevin MacLeod (incompetech.com), CC BY 4.0
